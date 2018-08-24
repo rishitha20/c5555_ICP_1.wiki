@@ -17,20 +17,24 @@ Zenhub helps teams for more accurate metrics; focus on product, not process. Zen
 
 * CREATELY
 Easily draw diagrams online using Creately's online diagramming tool. Diagram software packed with templates and features.
+
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(368).png?raw=true)
 
 * WEB STORM
-WebStorm brings you smart coding assistance for JavaScript and compiled-to-JavaScript languages, Node.js, HTML and CSS. Enjoy code completion, powerful navigation features, on-the-fly error detection, and refactorings for all of these languages.
+WebStorm brings you smart coding assistance for JavaScript and compiled-to-JavaScript languages, Node.js, HTML and CSS. 
+
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(365).png?raw=true)
 
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(366).png?raw=true)
 
 * ANDROID STUDIO
 Android Studio is the official integrated development environment (IDE) for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specifically for Android development.
-https://github.com/rishitha20/c5555_ICP_1/blob/master/android%20studio.png?raw=true
+
+![](https://github.com/rishitha20/c5555_ICP_1/blob/master/android%20studio.png?raw=true)
 
 * BRACKETS
 Brackets is a source code editor with a primary focus on web development. Created by Adobe Systems, it is free and open-source software licensed under the MIT License, and is currently maintained on GitHub by Adobe and other open-sourced developers.
+
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(391).png?raw=true)
 
 * IONIC
