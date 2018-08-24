@@ -1,4 +1,6 @@
-Welcome to the c5555_ICP1 wiki!
+NAME : RISHITHA BOBBA
+
+CLASS ID : 4
 
 
 * GITHUB DESKTOP
@@ -16,11 +18,13 @@ Zenhub helps teams for more accurate metrics; focus on product, not process. Zen
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(386).png?raw=true)
 
 * CREATELY
+
 Easily draw diagrams online using Creately's online diagramming tool. Diagram software packed with templates and features.
 
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(368).png?raw=true)
 
 * WEB STORM
+
 WebStorm brings you smart coding assistance for JavaScript and compiled-to-JavaScript languages, Node.js, HTML and CSS. 
 
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(365).png?raw=true)
@@ -57,3 +61,5 @@ npm is the package manager for JavaScript and the world's largest software regis
 REFERENCES
 * Google
 * CS5551 Tutorial-1
+
+My patner's wiki link : https://github.com/benamreview/CS5551-Team7-1-ICP/wiki
