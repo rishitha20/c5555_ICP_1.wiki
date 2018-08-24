@@ -47,7 +47,7 @@ Brackets is a source code editor with a primary focus on web development.
 
 Ionic is the app platform for web developers.
 
-![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(380).png?raw=true)
+![](https://github.com/rishitha20/c5555_ICP_1/blob/master/g.Ionic-CLI.jpg?raw=true)
 
 * NODE AND NPM
 
