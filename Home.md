@@ -28,20 +28,26 @@ WebStorm brings you smart coding assistance for JavaScript and compiled-to-JavaS
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(366).png?raw=true)
 
 * ANDROID STUDIO
+
 Android Studio is the official integrated development environment (IDE) for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specifically for Android development.
 
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/android%20studio.png?raw=true)
 
-* BRACKETS
-Brackets is a source code editor with a primary focus on web development. Created by Adobe Systems, it is free and open-source software licensed under the MIT License, and is currently maintained on GitHub by Adobe and other open-sourced developers.
+* BRACKETS 
+
+Brackets is a source code editor with a primary focus on web development. 
 
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(391).png?raw=true)
 
 * IONIC
 
+Ionic is the app platform for web developers.
+
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(380).png?raw=true)
 
 * NODE AND NPM
+
+npm is the package manager for JavaScript and the world's largest software registry.
 
 ![](https://github.com/rishitha20/c5555_ICP_1/blob/master/Screenshot%20(392).png?raw=true)
 
